@@ -1,1 +1,1 @@
-Welcome to the WadLogTail wiki!
+#Welcome!
