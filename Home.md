@@ -31,7 +31,6 @@ That's it! Have fun!
 ##What's missing?
 
 * Not much options to set up behavior.
-* Only 2 columns (Time and Message) are displayed currently.
 * Poor error handling
 
 We will work on this.
